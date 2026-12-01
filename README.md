@@ -70,9 +70,16 @@
 
 • What it does: A stylized, 3D browser-based action-hunting and crafting expedition game built using Three.js, TypeScript, and Vite. Players explore untamed biomes, hunt ferocious apex beasts featuring telegraphed combat mechanics (combos, dodge rolls, and dynamic lock-on targeting), harvest natural resources, track wildlife clues, and manage base camp upgrades across three distinct stages.
 
-• [github.com](https://github.com/patro15064-png/Prehistoric-Wilds)
+• https://github.com/patro15064-png/Prehistoric-Wilds
 
 • Business/Technical Impact: Implements low-overhead 3D asset rendering and interactive environmental collision in the browser using Three.js. Leverages strongly-typed TypeScript state systems to manage real-time gameplay loops, complex input handling for 4 distinct weapon classes, dynamic combat hitboxes, and continuous state automation scripts optimized for fast Vite bundle delivery.
+
+6. ⚡ NexGate | [Your Role:- Lead Full-Stack EDA Architect & Security Engineer]
+What it does: A browser-native digital logic and pin-accurate 74xx TTL circuit simulator built with React, TypeScript, Vite, and Tailwind CSS. Features a real-time 4-state IEEE-1164 simulation engine (0/1/Z/X), an 8-channel virtual Logic Analyzer, an interactive 2–4 variable Karnaugh Map (K-Map) and Boolean SOP/POS converter, a Saved Circuits Vault, clean lab export tools (SVG/PNG/Markdown), and an integrated BYOK OpenCode-style AI Circuit Agent for automated circuit synthesis and debugging.
+
+> https://github.com/patro15064-png/nexgate
+
+Business/Technical Impact: Delivers a zero-install, precision hardware EDA workflow for digital logic design labs, eliminating legacy desktop tooling barriers. Implements an event-driven netlist evaluation engine with oscillation detection and live Electrical Rule Checking (ERC), paired with strict client-side security hardening—including Zod schema sanitization, zero eval() execution, and zero-leakage in-memory API key handling for AI-assisted schematic generation.
 
 🤝 Let's Connect!
 
