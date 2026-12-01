@@ -72,16 +72,17 @@
 
 • https://github.com/patro15064-png/Prehistoric-Wilds
 
-• Business/Technical Impact: Implements low-overhead 3D asset rendering and interactive environmental collision in the browser using Three.js. Leverages strongly-typed TypeScript state systems to manage real-time gameplay loops, complex input handling for 4 distinct weapon classes, dynamic combat hitboxes, and continuous state automation scripts optimized for fast Vite bundle delivery.
+• **Business/Technical Impact:** Implements low-overhead 3D asset rendering and interactive environmental collision in the browser using Three.js. Leverages strongly-typed TypeScript state systems to manage real-time gameplay loops, complex input handling for 4 distinct weapon classes, dynamic combat hitboxes, and continuous state automation scripts optimized for fast Vite bundle delivery.
 
-6. ⚡ NexGate | [Your Role:- Lead Full-Stack EDA Architect & Security Engineer]
-What it does: A browser-native digital logic and pin-accurate 74xx TTL circuit simulator built with React, TypeScript, Vite, and Tailwind CSS. Features a real-time 4-state IEEE-1164 simulation engine (0/1/Z/X), an 8-channel virtual Logic Analyzer, an interactive 2–4 variable Karnaugh Map (K-Map) and Boolean SOP/POS converter, a Saved Circuits Vault, clean lab export tools (SVG/PNG/Markdown), and an integrated BYOK OpenCode-style AI Circuit Agent for automated circuit synthesis and debugging.
+### 6. ⚡ NexGate | [Your Role:- Lead Full-Stack EDA Architect & Security Engineer]
+
+> **What it does:** A browser-native digital logic and pin-accurate 74xx TTL circuit simulator built with React, TypeScript, Vite, and Tailwind CSS. Features a real-time 4-state IEEE-1164 simulation engine (0/1/Z/X), an 8-channel virtual Logic Analyzer, an interactive 2–4 variable Karnaugh Map (K-Map) and Boolean SOP/POS converter, a Saved Circuits Vault, clean lab export tools (SVG/PNG/Markdown), and an integrated BYOK OpenCode-style AI Circuit Agent for automated circuit synthesis and debugging.
 
 > https://github.com/patro15064-png/nexgate
 
-Business/Technical Impact: Delivers a zero-install, precision hardware EDA workflow for digital logic design labs, eliminating legacy desktop tooling barriers. Implements an event-driven netlist evaluation engine with oscillation detection and live Electrical Rule Checking (ERC), paired with strict client-side security hardening—including Zod schema sanitization, zero eval() execution, and zero-leakage in-memory API key handling for AI-assisted schematic generation.
+> **Business/Technical Impact:** Delivers a zero-install, precision hardware EDA workflow for digital logic design labs, eliminating legacy desktop tooling barriers. Implements an event-driven netlist evaluation engine with oscillation detection and live Electrical Rule Checking (ERC), paired with strict client-side security hardening—including Zod schema sanitization, zero eval() execution, and zero-leakage in-memory API key handling for AI-assisted schematic generation.
 
-🤝 Let's Connect!
+## Let's Connect!
 
 I am always open to discussing open-source projects, software engineering, or potential collaborative opportunities. Feel free to explore my work or reach out directly!You can reach out to my LinkedIN account linked to my GitHub profile!
 
