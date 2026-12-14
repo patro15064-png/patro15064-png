@@ -30,59 +30,94 @@
   - 📊 **Data Analytics & Engineering** 
 
 
+<div align="center">
 
+  <!-- Animated Hero Banner -->
+  <img src="https://vercel.app" width="100%" alt="Suraj Patro Banner" />
 
-### 🌟 Featured Projects
+  <!-- Typing Intro Animation -->
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 
-#### 1. Lecture-Summariser | [Your Role:- Full-stack Development / Engineering.]
+  <br /><br />
 
-- **What it does:** Turn raw lecture recordings and notes into interactive study tools. Built with Next.js and Gemini 2.0, it generates timestamped Mermaid concept graphs, diagnostic quizzes, Feynman recall prompts, and Obsidian-ready Markdown files without storing your API keys on a server.
-  
-- **https://github.com/patro15064-png/Lecture-Summariser**
-  
-- **Business/Technical Impact:** Automates study material generation and saves student hours by converting long recordings into structured, visual, and actionable review notes efficiently.
+  <!-- Social Badges -->
+  <a href="mailto:patro15064@gmail.com"><img src="https://shields.io" alt="Email" /></a>
+  <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+  <a href="https://youtube.com"><img src="https://shields.io" alt="YouTube" /></a>
+  <a href="https://twitch.tv"><img src="https://shields.io" alt="Twitch" /></a>
+  <a href="https://instagram.com"><img src="https://shields.io" alt="Instagram" /></a>
 
-#### 2. Skill Mesh | [Your Role:- Debugging and helping it function correctly.]
+  <br /><br />
 
-- **What it does:** A collaborative platform designed to visualize, connect with people in community about various problems and other issues easily.
+  <!-- Education & Profile Pills -->
+  <img src="https://shields.io" alt="Degree" />
+  <img src="https://shields.io" alt="University" />
+  <img src="https://shields.io" alt="Location" />
+  <img src="https://komarev.com" alt="Profile Views" />
 
-- **Business/Technical Impact:** Makes it easy for a community to operate and function smoothly.
+</div>
 
-- 📁 https://github.com/Nishanth-1008/SkillMesh
+---
 
-#### 3. 🔴Currently In Progress:-| [Your Role:- Backend+Frontend UI/UX and also designing]
+## 🔗 About
 
-- **What it does:** A communication utility that integrates Truecaller's identity verification with Discord's server ecosystems to enhance user trust with adding new security features and also steps towards weather info.
+I'm a **B.Tech Computer Science & Engineering** student at **VIT-AP University** (Class of 2030) based in Hyderabad, India. I build zero-install browser tools, multi-agent AI pipelines, 3D interactive visualizations, and hardware simulators—learning by shipping real, working software.
 
-- **Business/Technical Impact:** Better management of communication with more security and helpful features.
+A few engineering habits run through everything I build:
 
-- 📁 Currently in private repository.
+* **I ship live, zero-install software.** Most of my projects deploy directly to the edge on Cloudflare Workers or Vercel with live URLs, strict CSP headers, and offline fallbacks.
+* **I build with zero fake data & strict validation.** From verbatim transcript grounding and DAG cycle detection to Zod-guarded AI tool calls and 64-step simulation guards, I verify outputs rather than relying on canned demos.
+* **I focus on client-side performance & privacy.** API keys stay in session/local storage under Bring-Your-Own-Key (BYOK) models, while heavy compute runs in Web Workers, Web Audio, or GPU shaders.
 
-#### 4. SoulCredit | [Your Role:- Game Development / Systems Programming.]
+> **Currently:** Building a Discord communication utility integrating identity verification, server security features, and live weather data, while sharpening my **Python DSA** and **SaaS architecture** skills.  
+> **Open to:** Half-time, remote software engineering internships with strong mentorship, open-source collaboration, and hackathon teams.
 
-- **What it does:** A faithful Shattered Pixel Dungeon (SPD) style turn-based roguelike built natively in Godot 4.x with GDScript. Set in a corporate dystopian world where "Your Lifespan is Your Currency," it features a unique time-based mechanics loop, procedural dungeon generation across 10 floors and 5 sectors, and deep narrative systems centered around a protagonist fighting back against an ironclad corporate hierarchy.
-  
-- **https://github.com/patro15064-png/SoulCredit**
-  
-- **Business/Technical Impact:** Implements complex state machines for turn-based combat, optimized grid-based collision handling, and modular architectural systems in Godot 4.x that ensure performance scaling during extensive dungeon generation sequences.
+---
 
-### 5. 🦖 Prehistoric Wilds | [Your Role:- 3D Front-End Developer / Gameplay Programmer]
+## 🚀 Featured Projects
 
-• What it does: A stylized, 3D browser-based action-hunting and crafting expedition game built using Three.js, TypeScript, and Vite. Players explore untamed biomes, hunt ferocious apex beasts featuring telegraphed combat mechanics (combos, dodge rolls, and dynamic lock-on targeting), harvest natural resources, track wildlife clues, and manage base camp upgrades across three distinct stages.
+| # | Preview | Project & Links | What It Does & Hard Engineering | Tech Stack |
+| :-: | :-: | :--- | :--- | :--- |
+| **1** | <img src="https://githubusercontent.com" width="140" alt="NexGate" /> | **[NexGate](https://github.com)**<br>[Live App](https://workers.dev) | **Browser-Native Digital Logic & 74xx TTL EDA Workbench**<br>• 4-state (`0/1/Z/X`) event-driven engine with 64-step oscillation guard<br>• 26 pin-accurate 74xx ICs, 8-CH logic analyzer, Quine-McCluskey K-Map solver & Verilog/VHDL export | `TypeScript` `React 19` `Vite` `Zustand` `Cloudflare Workers` |
+| **2** | <img src="https://githubassets.com" width="140" alt="Kairo 3D" /> | **[Kairo 3D](https://github.com)**<br>[Live Studio](https://workers.dev) | **Interactive 3D/2D Architecture, Flowchart & Chaos Visualizer**<br>• Extracts architecture graphs from code, stack traces, repos, or plain English<br>• Critical path latency estimation, blast-radius chaos testing & fine-tuned Qwen model | `TypeScript` `Three.js` `Vite` `Cloudflare Workers AI` |
+| **3** | <img src="https://githubassets.com" width="140" alt="Lecture-Summariser" /> | **[Lecture-Summariser](https://github.com)**<br>[Live App](https://vercel.app) | **Multimodal Lecture-to-Learning Pipeline**<br>• 6-agent pipeline with strict verbatim quote grounding & DAG cycle breaking<br>• Web Audio `.wav` slicing, SM-2 spaced repetition flashcards & hands-free Commute Mode | `Next.js 16` `TypeScript` `Gemini 2.0` `Web Audio API` `Mermaid` |
+| **4** | <img src="https://githubassets.com" width="140" alt="Prehistoric Wilds" /> | **[Prehistoric Wilds](https://github.com)**<br>[Repository](https://github.com) | **Stylized 3D Browser Action-Hunting & Crafting Expedition**<br>• Telegraphed i-frame combat, 4 weapon classes & dynamic predator-prey ecology<br>• QTE campfire cooking, wildlife clue tracking & 3-stage base camp upgrades | `Three.js` `TypeScript` `Vite` `Vitest` `Cloudflare Pages` |
+| **5** | <img src="https://githubassets.com" width="140" alt="SoulCredit" /> | **[SoulCredit](https://github.com)**<br>[Repository](https://github.com) | **Turn-Based Roguelike Dungeon Crawler**<br>• Corporate-dystopia roguelike where your lifespan is your currency<br>• Headless seeded dungeon generation, shadowcasting FOV & A* pathfinding | `Godot 4.x` `GDScript` |
+| **6** | <img src="https://githubassets.com" width="140" alt="CyberSafe & Galaxy 1" /> | **[CyberSafe & Galaxy 1](https://github.com)**<br>[Live Site](https://vercel.app) | **Cybercrime Awareness Exhibition & 3D GPU Simulation**<br>• Real-time 500,000-particle GPU galaxy with interactive cursor gravity pull<br>• Interactive phishing diagnostics, instincts quiz & live `/admin` analytics | `JavaScript` `Three.js` `HTML5` `CSS3` `Vercel` |
+| **7** | <img src="https://githubassets.com" width="140" alt="CallHub" /> | **[CallHub](https://github.com)**<br>[Repository](https://github.com) | **AI-Powered Personal Call Organizer**<br>• Multi-language call transcription, spam detection & custom per-group AI summaries<br>• RAG chatbot over call history with Discord-style channel organization | `AI / RAG` `Full-Stack` |
 
-• https://github.com/patro15064-png/Prehistoric-Wilds
+---
 
-• **Business/Technical Impact:** Implements low-overhead 3D asset rendering and interactive environmental collision in the browser using Three.js. Leverages strongly-typed TypeScript state systems to manage real-time gameplay loops, complex input handling for 4 distinct weapon classes, dynamic combat hitboxes, and continuous state automation scripts optimized for fast Vite bundle delivery.
+## 🛠️ Tech Stack
 
-### 6. ⚡ NexGate | [Your Role:- Lead Full-Stack EDA Architect & Security Engineer]
+**Languages**  
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![Python](https://shields.io)
+![Java](https://shields.io)
+![GDScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
 
-> **What it does:** A browser-native digital logic and pin-accurate 74xx TTL circuit simulator built with React, TypeScript, Vite, and Tailwind CSS. Features a real-time 4-state IEEE-1164 simulation engine (0/1/Z/X), an 8-channel virtual Logic Analyzer, an interactive 2–4 variable Karnaugh Map (K-Map) and Boolean SOP/POS converter, a Saved Circuits Vault, clean lab export tools (SVG/PNG/Markdown), and an integrated BYOK OpenCode-style AI Circuit Agent for automated circuit synthesis and debugging.
+**Frontend, 3D & Game Engines**  
+![React](https://shields.io)
+![Next.js](https://shields.io)
+![Three.js](https://shields.io)
+![Vite](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![Flutter](https://shields.io)
+![Godot Engine](https://shields.io)
 
-> https://github.com/patro15064-png/nexgate
+**Backend, Databases & Data Analytics**  
+![Node.js](https://shields.io)
+![FastAPI](https://shields.io)
+![MySQL](https://shields.io)
+![Supabase](https://shields.io)
+![Firebase](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
 
-> **Business/Technical Impact:** Delivers a zero-install, precision hardware EDA workflow for digital logic design labs, eliminating legacy desktop tooling barriers. Implements an event-driven netlist evaluation engine with oscillation detection and live Electrical Rule Checking (ERC), paired with strict client-side security hardening—including Zod schema sanitization, zero eval() execution, and zero-leakage in-memory API key handling for AI-assisted schematic generation.
-
-## Let's Connect!
-
-I am always open to discussing open-source projects, software engineering, or potential collaborative opportunities. Feel free to explore my work or reach out directly!You can reach out to my LinkedIN account linked to my GitHub profile!
-
+**Cloud, Edge & DevOps**  
