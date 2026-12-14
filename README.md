@@ -31,23 +31,57 @@
 
 
 
-> **Currently:** Building a Discord communication utility integrating identity verification, server security features, and live weather data, while sharpening my **Python DSA** and **SaaS architecture** skills.  
-> **Open to:** Half-time, remote software engineering internships with strong mentorship, open-source collaboration, and hackathon teams.
 
----
+🚀 Featured Projects
 
-## 🚀 Featured Projects
 
-| # | Preview | Project & Links | What It Does & Hard Engineering | Tech Stack |
-| :-: | :-: | :--- | :--- | :--- |
-| **1** | <img src="https://githubusercontent.com" width="140" alt="NexGate" /> | **[NexGate](https://github.com)**<br>[Live App](https://workers.dev) | **Browser-Native Digital Logic & 74xx TTL EDA Workbench**<br>• 4-state (`0/1/Z/X`) event-driven engine with 64-step oscillation guard<br>• 26 pin-accurate 74xx ICs, 8-CH logic analyzer, Quine-McCluskey K-Map solver & Verilog/VHDL export | `TypeScript` `React 19` `Vite` `Zustand` `Cloudflare Workers` |
-| **2** | <img src="https://githubassets.com" width="140" alt="Kairo 3D" /> | **[Kairo 3D](https://github.com)**<br>[Live Studio](https://workers.dev) | **Interactive 3D/2D Architecture, Flowchart & Chaos Visualizer**<br>• Extracts architecture graphs from code, stack traces, repos, or plain English<br>• Critical path latency estimation, blast-radius chaos testing & fine-tuned Qwen model | `TypeScript` `Three.js` `Vite` `Cloudflare Workers AI` |
-| **3** | <img src="https://githubassets.com" width="140" alt="Lecture-Summariser" /> | **[Lecture-Summariser](https://github.com)**<br>[Live App](https://vercel.app) | **Multimodal Lecture-to-Learning Pipeline**<br>• 6-agent pipeline with strict verbatim quote grounding & DAG cycle breaking<br>• Web Audio `.wav` slicing, SM-2 spaced repetition flashcards & hands-free Commute Mode | `Next.js 16` `TypeScript` `Gemini 2.0` `Web Audio API` `Mermaid` |
-| **4** | <img src="https://githubassets.com" width="140" alt="Prehistoric Wilds" /> | **[Prehistoric Wilds](https://github.com)**<br>[Repository](https://github.com) | **Stylized 3D Browser Action-Hunting & Crafting Expedition**<br>• Telegraphed i-frame combat, 4 weapon classes & dynamic predator-prey ecology<br>• QTE campfire cooking, wildlife clue tracking & 3-stage base camp upgrades | `Three.js` `TypeScript` `Vite` `Vitest` `Cloudflare Pages` |
-| **5** | <img src="https://githubassets.com" width="140" alt="SoulCredit" /> | **[SoulCredit](https://github.com)**<br>[Repository](https://github.com) | **Turn-Based Roguelike Dungeon Crawler**<br>• Corporate-dystopia roguelike where your lifespan is your currency<br>• Headless seeded dungeon generation, shadowcasting FOV & A* pathfinding | `Godot 4.x` `GDScript` |
-| **6** | <img src="https://githubassets.com" width="140" alt="CyberSafe & Galaxy 1" /> | **[CyberSafe & Galaxy 1](https://github.com)**<br>[Live Site](https://vercel.app) | **Cybercrime Awareness Exhibition & 3D GPU Simulation**<br>• Real-time 500,000-particle GPU galaxy with interactive cursor gravity pull<br>• Interactive phishing diagnostics, instincts quiz & live `/admin` analytics | `JavaScript` `Three.js` `HTML5` `CSS3` `Vercel` |
-| **7** | <img src="https://githubassets.com" width="140" alt="CallHub" /> | **[CallHub](https://github.com)**<br>[Repository](https://github.com) | **AI-Powered Personal Call Organizer**<br>• Multi-language call transcription, spam detection & custom per-group AI summaries<br>• RAG chatbot over call history with Discord-style channel organization | `AI / RAG` `Full-Stack` |
+#	Project	What It Does	Hard Part & Engineering	Tech Stack	Links
+1
+	NexGate	Browser-native Digital Logic & 74xx TTL hardware EDA workbench with schematic capture and live oscilloscope	4-state (0/1/Z/X) event-driven engine, 26 pin-accurate 74xx ICs, Quine-McCluskey K-Map solver, Verilog/VHDL export & BYOK AI agent	TypeScript React 19 Vite Zustand Cloudflare Workers	Repo · Live App
+2
+	Kairo 3D	Interactive 3D/2D system architecture, flowchart & chaos visualizer from code, repos, or plain English	Canonical graph extraction, critical path & queueing latency estimation, blast-radius chaos experiments & multi-provider BYOK AI	TypeScript Three.js Vite Cloudflare Workers AI	Repo · Live Studio
+3
+	Lecture-Summariser	Multimodal lecture-to-learning pipeline turning audio, video & transcripts into active study systems	6-agent pipeline with strict verbatim grounding, topological DAG cycle breaking, Web Audio .wav slicing & SM-2 spaced repetition	Next.js 16 TypeScript Gemini 2.0 Web Audio API Mermaid	Repo · Live App
+4
+	Prehistoric Wilds	Stylized 3D browser action-hunting, gathering, cooking & base-building expedition	Telegraphed i-frame combat, 4 weapon classes, predator-prey ecology, QTE hearth cooking & 3-stage camp progression	Three.js TypeScript Vite Vitest Cloudflare Pages	Repo
+5
+	SoulCredit	Corporate-dystopia turn-based roguelike dungeon crawler where your lifespan is your currency	Headless seeded dungeon generation, shadowcasting FOV, A* tap-to-move pathfinding & strict turn-order scheduling	Godot 4.x GDScript	Repo
+6
+	CyberSafe & Galaxy 1	Interactive cybercrime awareness exhibition paired with a 500,000-particle 3D GPU galaxy simulation	Real-time 500k GPU particle physics with cursor gravity pull, interactive phishing diagnostics & live /admin analytics	JavaScript Three.js HTML5 CSS3 Vercel	Repo · Live Site
+7
+	CallHub	AI-powered personal call organizer with auto-transcription, spam lookup, and RAG search over call history	Multi-language transcription, custom per-group AI summary prompts & Discord-style topic organization	AI / RAG Full-Stack	Repo
 
----
 
+🛠️ Tech Stack
+
+Languages
+
+
+
+
+
+
+Frontend, 3D & Game Engines
+
+
+
+
+
+
+Backend, Databases & Data Analytics
+
+
+
+
+
+
+Cloud, Edge & DevOps
+
+
+
+
+
+
+
+📊 GitHub Activity
   
