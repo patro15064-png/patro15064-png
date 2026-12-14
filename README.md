@@ -31,57 +31,14 @@
 
 
 
+## 🚀 Featured Projects
 
-🚀 Featured Projects
-
-
-#	Project	What It Does	Hard Part & Engineering	Tech Stack	Links
-1
-	NexGate	Browser-native Digital Logic & 74xx TTL hardware EDA workbench with schematic capture and live oscilloscope	4-state (0/1/Z/X) event-driven engine, 26 pin-accurate 74xx ICs, Quine-McCluskey K-Map solver, Verilog/VHDL export & BYOK AI agent	TypeScript React 19 Vite Zustand Cloudflare Workers	Repo · Live App
-2
-	Kairo 3D	Interactive 3D/2D system architecture, flowchart & chaos visualizer from code, repos, or plain English	Canonical graph extraction, critical path & queueing latency estimation, blast-radius chaos experiments & multi-provider BYOK AI	TypeScript Three.js Vite Cloudflare Workers AI	Repo · Live Studio
-3
-	Lecture-Summariser	Multimodal lecture-to-learning pipeline turning audio, video & transcripts into active study systems	6-agent pipeline with strict verbatim grounding, topological DAG cycle breaking, Web Audio .wav slicing & SM-2 spaced repetition	Next.js 16 TypeScript Gemini 2.0 Web Audio API Mermaid	Repo · Live App
-4
-	Prehistoric Wilds	Stylized 3D browser action-hunting, gathering, cooking & base-building expedition	Telegraphed i-frame combat, 4 weapon classes, predator-prey ecology, QTE hearth cooking & 3-stage camp progression	Three.js TypeScript Vite Vitest Cloudflare Pages	Repo
-5
-	SoulCredit	Corporate-dystopia turn-based roguelike dungeon crawler where your lifespan is your currency	Headless seeded dungeon generation, shadowcasting FOV, A* tap-to-move pathfinding & strict turn-order scheduling	Godot 4.x GDScript	Repo
-6
-	CyberSafe & Galaxy 1	Interactive cybercrime awareness exhibition paired with a 500,000-particle 3D GPU galaxy simulation	Real-time 500k GPU particle physics with cursor gravity pull, interactive phishing diagnostics & live /admin analytics	JavaScript Three.js HTML5 CSS3 Vercel	Repo · Live Site
-7
-	CallHub	AI-powered personal call organizer with auto-transcription, spam lookup, and RAG search over call history	Multi-language transcription, custom per-group AI summary prompts & Discord-style topic organization	AI / RAG Full-Stack	Repo
-
-
-🛠️ Tech Stack
-
-Languages
-
-
-
-
-
-
-Frontend, 3D & Game Engines
-
-
-
-
-
-
-Backend, Databases & Data Analytics
-
-
-
-
-
-
-Cloud, Edge & DevOps
-
-
-
-
-
-
-
-📊 GitHub Activity
-  
+| # | Project | What It Does | Hard Part & Engineering | Tech Stack | Links |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **1** | **[NexGate](https://github.com)** | Browser-native Digital Logic & 74xx TTL hardware EDA workbench with schematic capture and live oscilloscope | 4-state (`0/1/Z/X`) event-driven engine, 26 pin-accurate 74xx ICs, Quine-McCluskey K-Map solver, Verilog/VHDL export & BYOK AI agent | `TypeScript` `React 19` `Vite` `Zustand` `Cloudflare Workers` | [Repo](https://github.com) · [Live App](https://workers.dev) |
+| **2** | **[Kairo 3D](https://github.com)** | Interactive 3D/2D system architecture, flowchart & chaos visualizer from code, repos, or plain English | Canonical graph extraction, critical path & queueing latency estimation, blast-radius chaos experiments & multi-provider BYOK AI | `TypeScript` `Three.js` `Vite` `Cloudflare Workers AI` | [Repo](https://github.com) · [Live Studio](https://workers.dev) |
+| **3** | **[Lecture-Summariser](https://github.com)** | Multimodal lecture-to-learning pipeline turning audio, video & transcripts into active study systems | 6-agent pipeline with strict verbatim grounding, topological DAG cycle breaking, Web Audio `.wav` slicing & SM-2 spaced repetition | `Next.js 16` `TypeScript` `Gemini 2.0` `Web Audio API` `Mermaid` | [Repo](https://github.com) · [Live App](https://vercel.app) |
+| **4** | **[Prehistoric Wilds](https://github.com)** | Stylized 3D browser action-hunting, gathering, cooking & base-building expedition | Telegraphed i-frame combat, 4 weapon classes, predator-prey ecology, QTE hearth cooking & 3-stage camp progression | `Three.js` `TypeScript` `Vite` `Vitest` `Cloudflare Pages` | [Repo](https://github.com) |
+| **5** | **[SoulCredit](https://github.com)** | Corporate-dystopia turn-based roguelike dungeon crawler where your lifespan is your currency | Headless seeded dungeon generation, shadowcasting FOV, A* tap-to-move pathfinding & strict turn-order scheduling | `Godot 4.x` `GDScript` | [Repo](https://github.com) |
+| **6** | **[CyberSafe & Galaxy 1](https://github.com)** | Interactive cybercrime awareness exhibition paired with a 500,000-particle 3D GPU galaxy simulation | Real-time 500k GPU particle physics with cursor gravity pull, interactive phishing diagnostics & live `/admin` analytics | `JavaScript` `Three.js` `HTML5` `CSS3` `Vercel` | [Repo](https://github.com) · [Live Site](https://vercel.app) |
+| **7** | **[CallHub](https://github.com)** | AI-powered personal call organizer with auto-transcription, spam lookup, and RAG search over call history | Multi-language transcription, custom per-group AI summary prompts & Discord-style topic organization | `AI / RAG` `Full-Stack` | [Repo](https://github.com) |
