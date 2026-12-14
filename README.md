@@ -30,47 +30,6 @@
   - 📊 **Data Analytics & Engineering** 
 
 
-<div align="center">
-
-  <!-- Animated Hero Banner -->
-  <img src="https://vercel.app" width="100%" alt="Suraj Patro Banner" />
-
-  <!-- Typing Intro Animation -->
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-
-  <br /><br />
-
-  <!-- Social Badges -->
-  <a href="mailto:patro15064@gmail.com"><img src="https://shields.io" alt="Email" /></a>
-  <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-  <a href="https://youtube.com"><img src="https://shields.io" alt="YouTube" /></a>
-  <a href="https://twitch.tv"><img src="https://shields.io" alt="Twitch" /></a>
-  <a href="https://instagram.com"><img src="https://shields.io" alt="Instagram" /></a>
-
-  <br /><br />
-
-  <!-- Education & Profile Pills -->
-  <img src="https://shields.io" alt="Degree" />
-  <img src="https://shields.io" alt="University" />
-  <img src="https://shields.io" alt="Location" />
-  <img src="https://komarev.com" alt="Profile Views" />
-
-</div>
-
----
-
-## 🔗 About
-
-I'm a **B.Tech Computer Science & Engineering** student at **VIT-AP University** (Class of 2030) based in Hyderabad, India. I build zero-install browser tools, multi-agent AI pipelines, 3D interactive visualizations, and hardware simulators—learning by shipping real, working software.
-
-A few engineering habits run through everything I build:
-
-* **I ship live, zero-install software.** Most of my projects deploy directly to the edge on Cloudflare Workers or Vercel with live URLs, strict CSP headers, and offline fallbacks.
-* **I build with zero fake data & strict validation.** From verbatim transcript grounding and DAG cycle detection to Zod-guarded AI tool calls and 64-step simulation guards, I verify outputs rather than relying on canned demos.
-* **I focus on client-side performance & privacy.** API keys stay in session/local storage under Bring-Your-Own-Key (BYOK) models, while heavy compute runs in Web Workers, Web Audio, or GPU shaders.
 
 > **Currently:** Building a Discord communication utility integrating identity verification, server security features, and live weather data, while sharpening my **Python DSA** and **SaaS architecture** skills.  
 > **Open to:** Half-time, remote software engineering internships with strong mentorship, open-source collaboration, and hackathon teams.
@@ -91,33 +50,4 @@ A few engineering habits run through everything I build:
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages**  
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
-![Java](https://shields.io)
-![GDScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-
-**Frontend, 3D & Game Engines**  
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Three.js](https://shields.io)
-![Vite](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Flutter](https://shields.io)
-![Godot Engine](https://shields.io)
-
-**Backend, Databases & Data Analytics**  
-![Node.js](https://shields.io)
-![FastAPI](https://shields.io)
-![MySQL](https://shields.io)
-![Supabase](https://shields.io)
-![Firebase](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-
-**Cloud, Edge & DevOps**  
+  
